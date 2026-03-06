@@ -8,7 +8,7 @@ I love working on all my little projects and I wish I was better at documenting 
 
 I mostly work with python on my personal projects but I know typescript, java, C, SQL and some other languages :)
 
-If you're trying to reach me just send a message on LinkedIn !
+If you're trying to reach me just send a message on [LinkedIn](https://www.linkedin.com/in/charlie-cassell-b37069349)!
 
 More Little Facts:
   - I'm top 0.9% on Leetcode
