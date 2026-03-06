@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I'm Charlie (or Affonic), a Software Engineer currently studying at USYD.
+I'm Charlie (or Affonic), a Software Engineer currently Developing at Carbon8 and studying at USYD.
 
 I'm obsessed with efficiency and automation so if there is a task I've founde myself doing one too many times you can bet I've had a go at automating it.
 
